@@ -1,0 +1,11 @@
+/* Ribbon genérico */
+.ribbon { position: absolute; left: -50px; top: 14px; transform: rotate(-20deg); z-index: 2; }
+.ribbon .ribbon-badge { background: #2b6cb0; color: #fff; padding: .35rem 1.1rem; font-weight: 700; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
+
+/* Lista de features genérica */
+.card-features-3 { display: grid; grid-template-columns: repeat(3, auto); gap: .5rem 1rem; list-style: none; padding: 0; margin: 0 0 1rem 0; color: #64748b; font-size: .9rem; }
+
+/* Franja inferior promocional genérica */
+.card-strip { border-top: 1px dashed rgba(0,0,0,.12); background: #fafafa; padding: .6rem 1rem; color: #c41e3a; font-weight: 700; font-size: .9rem; }
+
+
