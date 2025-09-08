@@ -1,14 +1,13 @@
 import React, { useMemo, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import restaurantesData from '../../data/restaurantesData';
-import ContactModal from '../../components/ContactModal/ContactModal';
 import RestaurantModal from '../../components/RestaurantModal/RestaurantModal';
 import Header from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer';
 import './Restaurantes.css';
+import '../../styles/shared-cards.css';
 
 const Restaurantes = () => {
-  const [isModalOpen, setIsModalOpen] = useState(false);
   const [selected, setSelected] = useState(null);
   const [isRestModalOpen, setIsRestModalOpen] = useState(false);
   const params = useParams();
@@ -49,19 +48,19 @@ const Restaurantes = () => {
               <div key={r.id} className="card">
                 <div className="card-image">
                   <img src={r.imageUrl} alt={r.name} loading="lazy" />
-                  <div className="card-ribbon"><span className="ribbon-badge">{(r.region || r.city)}</span></div>
+                  <div className="ribbon"><span className="ribbon-badge">{(r.region || r.city)}</span></div>
                 </div>
                 <div className="card-body">
                   <h3 className="card-title">{r.name}</h3>
                   <p className="card-text">{r.cuisine} - {r.city}</p>
-                  <ul className="card-features">
+                  <ul className="card-features-3">
                     <li>✓ Reserva de mesa</li>
                     <li>✓ Cocina local</li>
                     <li>✓ Ambiente familiar</li>
                   </ul>
                   <button className="card-button" onClick={() => handleReserve(r)}>Reservar</button>
                 </div>
-                <div className="card-footer-strip">
+                <div className="card-strip">
                   <span>Promos especiales fines de semana</span>
                 </div>
               </div>

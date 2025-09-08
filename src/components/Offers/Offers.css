@@ -115,23 +115,7 @@
   z-index: 2;
 }
 
-/* Ribbon de ubicación */
-.offer-ribbon {
-  position: absolute;
-  left: -60px;
-  top: 14px;
-  transform: rotate(-20deg);
-  z-index: 2;
-}
-.ribbon-badge {
-  background: #2b6cb0;
-  color: #fff;
-  padding: 0.35rem 1.25rem;
-  font-weight: 700;
-  letter-spacing: 0.3px;
-  border-radius: 6px;
-  box-shadow: 0 4px 14px rgba(0,0,0,.2);
-}
+/* Ribbon ahora proviene de shared-cards.css */
 
 .offer-location {
   position: absolute;

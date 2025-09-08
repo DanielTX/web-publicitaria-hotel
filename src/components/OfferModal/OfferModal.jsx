@@ -7,12 +7,13 @@ const OfferModal = ({ isOpen, onClose, offer }) => {
   const [selectedDate, setSelectedDate] = useState('');
   const [guests, setGuests] = useState(2);
 
+  const [isSuccessOpen, setIsSuccessOpen] = useState(false);
+  const [successMsg, setSuccessMsg] = useState('');
   if (!offer) return null;
 
   const handleReservation = () => {
-    // Aquí se implementaría la lógica de reserva
-    alert(`Reserva realizada para ${offer.title} el ${selectedDate} para ${guests} huéspedes`);
-    onClose();
+    setSuccessMsg(`¡Reserva confirmada! ${guests} huésped(es) para ${offer.title} el ${selectedDate}.`);
+    setIsSuccessOpen(true);
   };
 
   const handleCalendarClick = () => {
@@ -27,6 +28,7 @@ const OfferModal = ({ isOpen, onClose, offer }) => {
   const discountPercentage = Math.round(((offer.originalPrice - offer.discountedPrice) / offer.originalPrice) * 100);
 
   return (
+    <>
     <Modal isOpen={isOpen} onClose={onClose} title={offer.title}>
       <div className="offer-modal-content">
         {/* Imagen de la oferta */}
@@ -136,6 +138,10 @@ const OfferModal = ({ isOpen, onClose, offer }) => {
         </div>
       </div>
     </Modal>
+    <Modal isOpen={isSuccessOpen} onClose={() => { setIsSuccessOpen(false); onClose(); }} title="Reserva realizada">
+      <p style={{margin:0}}>{successMsg}</p>
+    </Modal>
+    </>
   );
 };
 

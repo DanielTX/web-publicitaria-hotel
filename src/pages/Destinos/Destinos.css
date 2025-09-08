@@ -22,10 +22,9 @@
 .page-destinos.filtered .card-image { height: 320px; }
 
 /* Ribbon y features para Destinos */
-.card-ribbon { position: absolute; left: -50px; top: 14px; transform: rotate(-20deg); z-index: 2; }
-.card-ribbon .ribbon-badge { background: #2b6cb0; color: #fff; padding: .35rem 1.1rem; font-weight: 700; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
-.card-features { display: grid; grid-template-columns: repeat(3, auto); gap: .5rem 1rem; list-style: none; padding: 0; margin: 0 0 1rem 0; color: #64748b; font-size: .9rem; }
-.card-footer-strip { border-top: 1px dashed rgba(0,0,0,.12); background: #fafafa; padding: .6rem 1rem; color: #c41e3a; font-weight: 700; font-size: .9rem; }
+.card-ribbon { composes: ribbon; }
+.card-features { composes: card-features-3; }
+.card-footer-strip { composes: card-strip; }
 
 /* Responsive: 2 columnas en tablet, 1 columna en móvil */
 @media (max-width: 1024px) {

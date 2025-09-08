@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import offersData from '../../data/offersData';
 import OfferModal from '../OfferModal/OfferModal';
 import './Offers.css';
+import '../../styles/shared-cards.css';
 
 const Offers = () => {
   // Usar los datos importados del archivo offersData.js
@@ -52,7 +53,7 @@ const Offers = () => {
                   className="offer-image"
                   loading="lazy"
                 />
-                <div className="offer-ribbon">
+                <div className="ribbon">
                   <span className="ribbon-badge">{titleToLocation(offer.title)}</span>
                 </div>
                 <div className="offer-badge">
