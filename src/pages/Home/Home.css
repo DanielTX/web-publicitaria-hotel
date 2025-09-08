@@ -1,0 +1,28 @@
+/* Mobile First Responsive Design */
+
+/* Mobile (320px+) - Base styles */
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* Ajuste para el header fijo en móviles */
+.home > *:not(.header) {
+  margin-top: 70px;
+}
+
+/* Tablet (768px+) */
+@media (min-width: 768px) {
+  .home > *:not(.header) {
+    margin-top: 75px;
+  }
+}
+
+/* Desktop (1024px+) */
+@media (min-width: 1024px) {
+  .home > *:not(.header) {
+    margin-top: 80px;
+  }
+}
