@@ -240,6 +240,149 @@
   background: #5a6268;
 }
 
+/* Payment Section */
+.payment-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.payment-method-btn {
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  border: 2px solid #e5e5e5;
+  background: white;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.payment-method-btn:hover {
+  border-color: #c41e3a;
+  color: #c41e3a;
+}
+
+.payment-method-btn.active {
+  background: #c41e3a;
+  color: white;
+  border-color: #c41e3a;
+  box-shadow: 0 6px 18px rgba(196, 30, 58, 0.25);
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.payment-label {
+  font-weight: 600;
+  color: #555;
+}
+
+.payment-input {
+  padding: 0.75rem;
+  border: 2px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.payment-input:focus {
+  outline: none;
+  border-color: #c41e3a;
+}
+
+.qr-mock {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.qr-box {
+  width: 72px;
+  height: 72px;
+  background: repeating-linear-gradient(45deg, #ddd, #ddd 6px, #eee 6px, #eee 12px);
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.qr-text {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1rem;
+}
+
+.grid-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-col.full {
+  grid-column: 1 / -1;
+}
+
+.pay-now {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+/* Simple success alert */
+.simple-success-alert {
+  text-align: center;
+  padding: 1.25rem 1rem 1.5rem 1rem;
+}
+
+.simple-success-icon {
+  width: 86px;
+  height: 86px;
+  margin: 0 auto 0.75rem auto;
+  border-radius: 50%;
+  background: #e7f8ed;
+  color: #22c55e;
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid #d1fadf;
+}
+
+.simple-success-text {
+  margin: 0 0 1rem 0;
+  font-weight: 700;
+  color: #14532d;
+  font-size: 1.15rem;
+}
+
+.simple-success-ok {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.simple-success-ok:hover {
+  background: #4f46e5;
+}
+
 /* Responsive Styles */
 @media (max-width: 768px) {
   .offer-modal-content {
@@ -253,7 +396,8 @@
   .offer-pricing,
   .offer-details,
   .date-selection,
-  .guests-selection {
+  .guests-selection,
+  .payment-section {
     padding: 1rem;
   }
   
@@ -271,7 +415,12 @@
     padding: 0.875rem 1.5rem;
     font-size: 1rem;
   }
+  
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
 }
+
 
 
 
